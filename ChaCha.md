@@ -14,7 +14,7 @@ This chart shows the average time in seconds it takes to encrypt and decrypt str
 
 ![alt](https://github.com/Eralyen/minicrypt/blob/main/benchmark/chacha/chacha_aes_benchmark.png)
 
-Taken in-game.
+Taken in-game, using [this script](https://github.com/Eralyen/minicrypt/tree/main/benchmark/chacha).
 ## Usage
 ChaCha has two main methods:
 - `minicrypt.ChaCha.encrypt()`
