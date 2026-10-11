@@ -28,7 +28,7 @@ This module is located in `globals.minicrypt.ChaCha`.
 
 ### Methods
 
-#### `ChaCha.encrypt(key, plaintext, [plaintext_encoding="16bit"], [ciphertext_encoding="base64"], [nonce=null], [counter=1])`
+##### `ChaCha.encrypt(key, plaintext, [plaintext_encoding="16bit"], [ciphertext_encoding="base64"], [nonce=null], [counter=1])`
 
 <details open> <summary>Encrypts a plaintext.</summary>
 
@@ -50,7 +50,7 @@ This module is located in `globals.minicrypt.ChaCha`.
 
 </details>
 
-#### `ChaCha.decrypt(key, ciphertext, [plaintext_encoding="16bit"], [ciphertext_encoding="base64"], [counter=1])`
+##### `ChaCha.decrypt(key, ciphertext, [plaintext_encoding="16bit"], [ciphertext_encoding="base64"], [counter=1])`
 
 <details open> <summary>Decrypts the ciphertext.</summary>
 
