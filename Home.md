@@ -7,7 +7,7 @@ minicrypt is a cryptography library written in [MiniScript](https://miniscript.o
 ### Authentication
 - [[Poly1305]]: a one-time keyed authentication algorithm
 
-Miscellaneous modules:
+### Miscellaneous modules:
 - [[Errors]]
 - [[Encode]]
 - [[Utils]]
