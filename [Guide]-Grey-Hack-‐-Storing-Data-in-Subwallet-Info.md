@@ -43,7 +43,7 @@ print plaintext.len + " -> " + ciphertext.len
 
 ### Storing ChaCha20-Poly1305 encrypted data
 The plaintext and the AAD are padded, so it's a little more complicated than the above.
-To fit in 256 characters of ciphertext, you can allocate a maximum of **27 blocks** of text between the plaintext and the AAD.
+To fit the ciphertext in 256 characters, you can allocate a maximum of **27 blocks** of text between the plaintext and the AAD.
 
 Each block holds **16 bytes**, or **8 16-bit** characters, or **16 8-bit** characters.
 
