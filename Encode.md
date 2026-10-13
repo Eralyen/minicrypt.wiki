@@ -21,3 +21,4 @@ More comprehensive documentation is coming soon; in the meantime, the source cod
 ##### `Encode.B32ToHex(input)`
 ##### `Encode.intToHex(n)`
 ##### `Encode.hexBytesToB32(txt)`
+##### `Encode.getEncoding(type)`
