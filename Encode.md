@@ -11,7 +11,7 @@ More comprehensive documentation is coming soon; in the meantime, the source cod
 ##### `Encode.encodeText15(text)`
 ##### `Encode.encodeText8(text)`
 ##### `Encode.decodeText16(input, len)`
-##### `Encode.encodeText15(text)`
+##### `Encode.decodeText15(text)`
 ##### `Encode.decodeText8(input, len)`
 ##### `Encode.B32toB26(bi32)`
 ##### `Encode.B26toB32(bi26)`
