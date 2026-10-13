@@ -2,7 +2,7 @@
 
 One of the most compact ways to store arbitrary data in a string of 256 characters, as required by the subwallet info field, is by encoding that data in 15 bit characters. This particular encoding is provided by the [[Encode]] module, and is natively supported by most high level cryptographic methods in this library.
 
-Each character represents a 15-bit value. We can't represent arbitrary 16-bit values with 16-bit characters, since some values will inevitably turn into either `char(0)`, which is a string termination character, or in the range of `char(55296)` to `char(57343)`, which will throw a runtime error. By using 15-bit characters (spanning from `char(1)` to `char(32768)`), we avoid storing problematic characters.
+Each character represents a 15-bit value. We can't use 16-bit characters to store arbitrary 16-bit values, since some values will inevitably turn into either `char(0)`, which is a string termination character, or land in the range of `char(55296)` to `char(57343)`, which will throw a runtime error. By using 15-bit characters (spanning from `char(1)` to `char(32768)`), we avoid storing problematic characters.
 
 *Tip: use `minicrypt.Utils.hexdump(ciphertext, "15bit")` to visualize your stored data.*
 
@@ -50,6 +50,8 @@ To fit the ciphertext in 256 characters, you can allocate a maximum of **27 bloc
 Each block holds **16 bytes**, or **8 16-bit** characters, or **16 8-bit** characters.
 
 The blocks can be freely allocated to the AAD and the plaintext (including a 27-0 or 0-27 split). For example, if working with 16-bit plaintext, 56 characters (7 blocks) could be maximum length of the AAD, leaving a cap of 160 characters (20 blocks) for the plaintext.
+
+Plaintext + AAD: **432 bytes**, or **216 16-bit** characters, or **432 8-bit** characters => Ciphertext: **254 15-bit** characters.
 
 ```miniscript
 // Example with 16-bit plaintext
