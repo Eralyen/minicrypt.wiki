@@ -4,6 +4,8 @@ One of the most compact ways to store arbitrary data in a string of 256 16-bit c
 
 Each character represents a 15-bit value. We can't represent arbitrary 16-bit values with 16-bit characters, since some values will inevitably turn into either `char(0)`, which is a string termination character, or in the range of `char(55296)` to `char(57343)`, which will throw a runtime error. 15-bit characters under this encoding thus span from `char(1)` to `char(32768)`
 
+*Tip: use `minicrypt.Utils.hexdump(ciphertext, "15bit")` to visualize your stored data.*
+
 ## Storing data
 ### Storing raw data
 Plaintext: **480 bytes**, or **240 16-bit** characters, or **480 8-bit** characters => can be encoded into **256 15-bit** characters
