@@ -62,6 +62,7 @@ aad = "A" * 56
 
 // `ciphertext` will be stored in the subwallet info
 ciphertext = minicrypt.ChaCha20Poly1305.encrypt(key, plaintext, aad, "16bit", "15bit")
+if ciphertext.len > 256 then exit("ERROR: ciphertext is too long")
 
 print plaintext.len + ", " + aad.len + " -> " + ciphertext.len
 // 160, 56 -> 254
