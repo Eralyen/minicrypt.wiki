@@ -11,3 +11,6 @@ minicrypt is a cryptography library written in [MiniScript](https://miniscript.o
 - [[Errors]]
 - [[Encode]]
 - [[Utils]]
+
+### Guides:
+- [[Grey Hack - Storing Data in Subwallet Info | [Guide] Grey Hack ‐ Storing Data in Subwallet Info]]
