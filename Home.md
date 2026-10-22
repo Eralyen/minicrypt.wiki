@@ -11,9 +11,10 @@ minicrypt is a cryptography library written in [MiniScript](https://miniscript.o
 - [[Poly1305]]: a one-time keyed authentication algorithm
 
 ### Miscellaneous modules
-- [[Errors]]
-- [[Encode]]
-- [[Utils]]
+- [[Errors]]: the lightweight error object used throughout the library
+- [[Encode]]: used to turn various types of strings into integers and back
+- [[Math]]: miscellaneous math-related methods
+- [[Utils]]: miscellaneous utility methods
 
 ### Guides:
 - [[Grey Hack - Storing Data in Subwallet Info | [Guide] Grey Hack ‐ Storing Data in Subwallet Info]]
