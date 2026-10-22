@@ -8,7 +8,7 @@ BLAKE3 supports the following modes:
 
 All three modes output a 256-bit value by default, extendable by passing an optional argument.
 
-Important note: the BLAKE3's key derivation function is **not suitable for transforming human-readable passwords** (or low-entropy secrets in general) such as "password123" into a secure key. For that purpose, it's best to use password-based key derivation functions like [Argon2](https://en.wikipedia.org/wiki/Argon2), because they are designed to be resistant against brute-force and dictionary attacks.
+Important note: the BLAKE3's key derivation function is **not suitable for transforming passwords created by humans** (or low-entropy secrets in general) such as "password123" into secure keys. For that purpose, it's best to use password-based key derivation functions like [Argon2](https://en.wikipedia.org/wiki/Argon2), because they are designed to be resistant against brute-force and dictionary attacks.
 
 This module is located in `globals.minicrypt.BLAKE3`
 ## Methods
